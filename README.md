@@ -1,123 +1,146 @@
-<h1 align="center">Hi 👋, I'm Imteaz Khan</h1>
+# Hi, I'm Imteaz Khan 👋
 
-<h3 align="center">Full-Stack Web Developer · Laravel • React • MySQL</h3>
+### Full-Stack Web Developer | Laravel | React | Vue.js
+
+I am a passionate web developer focused on building modern, scalable, and user-friendly web applications. I mainly work with Laravel, PHP, React, Vue.js, MySQL, and JavaScript.
+
+I enjoy developing real-world applications such as e-commerce platforms, HR management systems, project management tools, car rental systems, hospital management systems, billing software, and ride-sharing applications.
+
+---
+
+## 🚀 About Me
+
+- 💻 Full-Stack Web Developer
+- 🔭 Working with Laravel, React, Vue.js, and MySQL
+- 🌱 Continuously learning modern web technologies
+- 🛒 Experienced in developing e-commerce applications
+- 🔐 Interested in authentication, authorization, and secure application design
+- 📊 Experienced with dashboard and management system development
+- 💳 Worked with online payment integration using SSLCommerz
+- 📫 GitHub: [@imteazkhan](https://github.com/imteazkhan)
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
+![Blade](https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+
+### Backend
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### Database & Tools
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+### 🛒 E-Mart
+
+An online shopping platform with React frontend, Laravel backend, MySQL database, and SSLCommerz payment integration.
+
+🔗 [View Repository](https://github.com/imteazkhan/e-Mart)
+
+---
+
+### 🚗 Car Rental Management System
+
+A full-stack car rental management system featuring role-based authentication, user management, and a scalable application structure.
+
+🔗 [View Repository](https://github.com/imteazkhan/Car-rental-management)
+
+---
+
+### 🚘 Cholen
+
+A ride-sharing application built with Laravel 12 for the backend and Vue.js for the frontend.
+
+🔗 [View Repository](https://github.com/imteazkhan/Cholen)
+
+---
+
+### 👥 HR Management System
+
+An HR management application developed with Laravel 12 and Blade.
+
+🔗 [View Repository](https://github.com/imteazkhan/HR-Management)
+
+---
+
+### 📋 Project Management System
+
+A project management backend application built with Laravel and MySQL.
+
+🔗 [View Repository](https://github.com/imteazkhan/project_management_backend)
+
+---
+
+### 💬 Teamora
+
+A messaging application built with React, Laravel, and MySQL.
+
+🔗 [View Repository](https://github.com/imteazkhan/teamora_frontend)
+
+---
+
+### 🛍️ E-Commerce Frontend
+
+An online shopping frontend application developed with React. The backend is built with Laravel and uses MySQL.
+
+🔗 [View Repository](https://github.com/imteazkhan/e-commerce-frontend)
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <em>Building scalable, maintainable, and production-ready web applications</em><br/>
-  🇧🇩 Bangladesh &nbsp;·&nbsp; 💼 Open to Opportunities
+  <img src="https://github-readme-stats.vercel.app/api?username=imteazkhan&show_icons=true&theme=tokyonight&hide_border=true" alt="Imteaz Khan's GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=imteazkhan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imteazkhan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=imteazkhan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-## 🧑‍💼 Professional Summary
+## 📈 Contribution Graph
 
-Results-driven **Full-Stack Web Developer** with hands-on experience designing and delivering
-end-to-end web solutions using **Laravel**, **React**, and **MySQL**. I focus on writing clean,
-testable, and maintainable code, with a strong emphasis on **system design**, **API architecture**,
-and **database performance**. Passionate about solving real-world business problems through
-well-engineered software.
+[![Imteaz Khan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=imteazkhan&theme=tokyo-night&hide_border=true)](https://github.com/imteazkhan)
 
 ---
 
-## 💼 Experience
-
-**Software Engineer** — *Nanosoft*
-> Developing and maintaining full-stack web applications, REST APIs, and admin/POS systems.
-> Collaborating with cross-functional teams to deliver reliable, scalable features.
-
----
-
-## 🎯 Core Competencies
-
-| Area | Expertise |
-|------|-----------|
-| **Backend** | Laravel, PHP, RESTful API Design, Authentication & Authorization |
-| **Frontend** | React, Vue.js, JavaScript (ES6+), Bootstrap, Tailwind |
-| **Database** | MySQL — schema design, query optimization, indexing |
-| **Architecture** | Clean Architecture, MVC, SOLID Principles, Role-Based Access Control |
-| **Domain** | POS Systems, Admin Panels, HR & Inventory Management |
-
----
-
-## 🛠️ Tech Stack
+## 🤝 Connect With Me
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="42" title="PHP"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="42" title="Laravel"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="42" title="React"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" width="42" title="Vue.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="42" title="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="42" title="MySQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" title="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="42" title="Bootstrap"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="42" title="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="42" title="CSS3"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-- **🧾 POS & Billing Management System** — Laravel + React
-  A production-grade point-of-sale platform with real-time billing, inventory sync, and reporting.
-
-- **🏢 HR Management System** — Laravel (Blade)
-  Employee records, attendance, payroll, and leave management with role-based dashboards.
-
-- **📦 Purchase Order & Inventory System**
-  Streamlined procurement workflow with stock tracking, vendor management, and alerts.
-
-- **🔐 Authentication & Role-Based Access System**
-  Secure, reusable auth module with granular permissions and audit logging.
-
-- **📰 WordPress News Portal**
-  Custom-themed, SEO-optimized news platform with editorial workflow.
-
----
-
-## 📚 Currently Learning
-
-- Laravel 12 — new features & ecosystem updates
-- Clean Architecture & Domain-Driven Design
-- Advanced testing (Pest / PHPUnit) and CI/CD workflows
-- System design & scalability patterns
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imteazkhan&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=imteazkhan&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imteazkhan&layout=compact&hide_border=true" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-<p align="left">
-  <a href="mailto:imteazkhan12@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://coders64.xyz/imteaz/index.html">
-    <img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <a href="https://github.com/imteazkhan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
-📫 **Email:** imteazkhan12@gmail.com  
-🌐 **Portfolio:** [coders64.xyz/imteaz](https://coders64.xyz/imteaz/index.html)  
-💬 **Ask me about:** Laravel, React, MySQL, PHP, REST APIs
-
 ---
 
 <p align="center">
-  <em>"Clean code always looks like it was written by someone who cares."</em>
+  <b>Thanks for visiting my profile!</b>
+</p>
+
+<p align="center">
+  ⭐ Feel free to explore my repositories and connect with me.
 </p>
