@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Imteaz Khan</h1>
 
-<h3 align="center">Full-Stack Web Developer · Laravel • React • Vue.js • MySQL</h3>
+<h3 align="center">Full-Stack Web Developer · Laravel • React • MySQL</h3>
 
 <p align="center">
   <em>Building scalable, maintainable, and production-ready web applications</em><br/>
