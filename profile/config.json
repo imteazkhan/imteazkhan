@@ -1,0 +1,89 @@
+{
+  "username": "imteazkhan",
+  "name": "IMTEAZ",
+  "role": "Full-stack web developer building Laravel + React apps",
+  "location": "Bangladesh",
+
+  "photo": {
+    "file": "my-photo01.jpeg",
+    "crop": { "left": 380, "top": 320, "size": 260 },
+    "head": { "cx": 0.515, "cy": 0.52, "rx": 0.315, "ry": 0.46 },
+    "shoulders": { "cx": 0.5, "cy": 1.22, "rx": 0.62, "ry": 0.3 }
+  },
+
+  "about": [
+    { "message": "Building production apps with Laravel 12, React and Vue.js", "date": "today" },
+    { "message": "Learning clean architecture, DDD and Pest testing", "date": "this week" },
+    { "message": "Shipped Cholen, a ride-sharing app on Laravel 12 + Vue.js", "date": "last month" },
+    { "message": "Started building full-stack web apps", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Bootstrap", "icon": "bootstrap" },
+    { "name": "Blade", "icon": "line:code" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "REST API", "icon": "line:api" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "SSLCommerz", "icon": "line:card" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "WordPress", "icon": "wordpress" }
+  ],
+
+  "projects": [
+    {
+      "name": "e-Mart",
+      "url": "https://github.com/imteazkhan/e-Mart",
+      "description": "Full-stack e-commerce platform with SSLCommerz payments.",
+      "language": "JavaScript",
+      "tags": ["react", "laravel", "mysql"]
+    },
+    {
+      "name": "Car-rental-management",
+      "url": "https://github.com/imteazkhan/Car-rental-management",
+      "description": "Car rental management system with role-based authentication.",
+      "language": "PHP",
+      "tags": ["laravel", "rbac"]
+    },
+    {
+      "name": "Cholen",
+      "url": "https://github.com/imteazkhan/Cholen",
+      "description": "Ride-sharing app with a Laravel 12 API and a Vue.js frontend.",
+      "language": "Vue",
+      "tags": ["laravel", "vue", "rides"]
+    },
+    {
+      "name": "HR-Management",
+      "url": "https://github.com/imteazkhan/HR-Management",
+      "description": "HR system for employees, attendance, payroll and leave.",
+      "language": "Blade",
+      "tags": ["laravel", "blade", "hr"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/imteazkhan" },
+    { "label": "LinkedIn", "icon": "line:linkedin", "url": "" },
+    { "label": "Email", "icon": "line:mail", "url": "mailto:imteazkhan12@gmail.com" },
+    { "label": "Portfolio", "icon": "line:globe", "url": "https://coders64.xyz/imteaz/index.html" }
+  ],
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
