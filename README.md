@@ -9,7 +9,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 244 commits, 0 PRs, 0 issues, 13 stars, 32 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: PHP 64%, JavaScript 18%, CSS 9%, Blade 7%, TypeScript 1%, Other 1%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph: contributions in the last year: 145 (Dec 28, 2025 - Jan 1, 2027); current streak: 0 days (no activity today); longest streak: 18 days (Dec 22, 2025 - Jan 8, 2026)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph: contributions in the last year: 145 (Dec 28, 2025 - Jan 2, 2027); current streak: 0 days (no activity today); longest streak: 18 days (Dec 22, 2025 - Jan 8, 2026)"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 
